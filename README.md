@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Monthly Sales Prediction (Multiple Linear Regression)
 DataWhiz Academy, Nagpur | Phone: 9890849052
 
@@ -44,3 +45,7 @@ Newspaper is not significant (p = 0.44), so its budget can be moved to other cha
 2. Go to https://share.streamlit.io and sign in with GitHub.
 3. Click **Create app**, choose your repository, branch `main` and main file `app.py`.
 4. Click **Deploy**. In 2 to 3 minutes you get a public link to share.
+=======
+# Machine-learning-2027
+New machine learning
+>>>>>>> 2886fb58490768db9e9e7e8f2a3d2771fcc1c87b
